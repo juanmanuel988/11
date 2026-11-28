@@ -1,0 +1,6 @@
+{
+  "name": "BiblioArca",
+  "description": "Biblioteca personal de archivos locales y en la nube con recordatorios por carpeta con fecha y hora, sincronización automática con Google Drive y Dropbox, y búsqueda rápida con etiquetas personalizadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
